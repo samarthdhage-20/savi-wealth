@@ -86,7 +86,13 @@ To add new images:
 - **Performance**: Optimized images and lazy loading
 
 ## 🛠️ Technologies
+Technical Feasibility:
 
+- Backend: Node.js + Express + MySQL for secure data storage.
+- Frontend: React + TypeScript (mobile-responsive).
+- AI Layer: OpenAI APIs for natural language processing.
+- Reporting: Recharts + PDF generator for insights.
+- Automation: Nodemailer for promotional mails + Google Sheets sync for admin visibility.
 - React 18 with TypeScript
 - Tailwind CSS for styling
 - Framer Motion for animations
@@ -95,7 +101,8 @@ To add new images:
 - Vite for build tooling
 
 ## 📱 Pages
-
+- **Chatbot Integration**: AI-powered assistant using OpenAI APIs for real-time user interaction
+- **Email Automation**: Promotional mail system using Nodemailer for campaign delivery and updates
 - **Home**: Hero, services overview, team, articles
 - **About**: Company story, team profiles, certifications
 - **Services**: Detailed service offerings with individual pages
